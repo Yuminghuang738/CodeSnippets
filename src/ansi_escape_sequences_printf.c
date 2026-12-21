@@ -1,5 +1,5 @@
 #include <stdio.h>
-// gcc ansi_escape_sequences_printf.c -l -o ansi_escape_sequences_printf
+// gcc ansi_escape_sequences_printf.c -lm -o ansi_escape_sequences_printf
 int main() 
 {
     int n = 100;
